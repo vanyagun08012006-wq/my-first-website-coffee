@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Ванягин, Крыжановский">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Art Lab - Искусство кофе</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="home-page">
+    <!-- GIF фон только для главной -->
+    <div class="gif-background">
+        <div class="gif-overlay"></div>
+        <img src="фон.gif" alt="Падающие кофейные зёрна" class="background-gif">
+    </div>
+
+    <div class="content">
+        <header class="header">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-icon">☕</span>
+                    Coffee Art Lab
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link active">Главная</a></li>
+                    <li><a href="recipes.html" class="nav-link">Рецепты</a></li>
+                    <li><a href="beans.html" class="nav-link">Зёрна</a></li>
+                    <li><a href="brewing.html" class="nav-link">Заваривание</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main class="main">
+            <section class="hero">
+                <h1 class="hero-title">
+                    <span class="title-line">Искусство</span>
+                    <span class="title-line">в каждой</span>
+                    <span class="title-line highlight">чашке</span>
+                </h1>
+                <p class="hero-subtitle">Откройте для себя магию кофе через призму науки и творчества</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="exploreRecipes()">Исследовать рецепты</button>
+                    <button class="btn btn-secondary" onclick="learnMore()">Узнать больше</button>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">рецептов</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">методов заваривания</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">∞</span>
+                        <span class="stat-label">вдохновения</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

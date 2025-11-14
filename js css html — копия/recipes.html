@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Ванягин, Крыжановский">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепты кофе - Coffee Art Lab</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="content">
+        <header class="header">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-icon">☕</span>
+                    Coffee Art Lab
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="recipes.html" class="nav-link active">Рецепты</a></li>
+                    <li><a href="beans.html" class="nav-link">Зёрна</a></li>
+                    <li><a href="brewing.html" class="nav-link">Заваривание</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="page-hero">
+            <h1 class="page-title">Кофейные рецепты</h1>
+            <p class="page-subtitle">От классического эспрессо до авторских напитков - откройте для себя мир вкусов</p>
+        </section>
+
+        <div class="cards-grid">
+            <!-- Рецепт 1 -->
+            <div class="card">
+                <img src="эспрессо.png" alt="Классический эспрессо" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Классический эспрессо</h3>
+                    <p class="card-text">Идеальный баланс крепости и аромата. Основополагающий напиток для всех кофейных рецептов.</p>
+                    <div class="recipe-details">
+                        <div class="detail">
+                            <strong>Время:</strong> 25-30 секунд
+                        </div>
+                        <div class="detail">
+                            <strong>Помол:</strong> Тонкий
+                        </div>
+                        <div class="detail">
+                            <strong>Температура:</strong> 90-96°C
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showRecipe('espresso')">Посмотреть рецепт</button>
+                </div>
+            </div>
+
+            <!-- Рецепт 2 -->
+            <div class="card">
+                <img src="капучино.png" alt="Нежный капучино" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Нежный капучино</h3>
+                    <p class="card-text">Идеальное соотношение эспрессо, молока и молочной пенки. Искусство в каждой чашке.</p>
+                    <div class="recipe-details">
+                        <div class="detail">
+                            <strong>Пропорции:</strong> 1/3 эспрессо, 1/3 молоко, 1/3 пенка
+                        </div>
+                        <div class="detail">
+                            <strong>Молоко:</strong> Цельное, 60-65°C
+                        </div>
+                        <div class="detail">
+                            <strong>Пенка:</strong> Плотная, бархатистая
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showRecipe('cappuccino')">Посмотреть рецепт</button>
+                </div>
+            </div>
+
+            <!-- Рецепт 3 -->
+            <div class="card">
+                <img src="латте.png" alt="Латте с сиропом" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Латте с сиропом</h3>
+                    <p class="card-text">Нежный молочный напиток с добавлением ванильного или карамельного сиропа.</p>
+                    <div class="recipe-details">
+                        <div class="detail">
+                            <strong>Основа:</strong> Двойной эспрессо
+                        </div>
+                        <div class="detail">
+                            <strong>Молоко:</strong> 200-250 мл
+                        </div>
+                        <div class="detail">
+                            <strong>Сироп:</strong> 15-20 мл
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showRecipe('latte')">Посмотреть рецепт</button>
+                </div>
+            </div>
+
+            <!-- Рецепт 4 -->
+            <div class="card">
+                <img src="американо.png" alt="Американо" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Американо</h3>
+                    <p class="card-text">Разбавленный эспрессо с горячей водой. Идеален для тех, кто предпочитает менее крепкий кофе.</p>
+                    <div class="recipe-details">
+                        <div class="detail">
+                            <strong>Пропорции:</strong> 1:2 или 1:3
+                        </div>
+                        <div class="detail">
+                            <strong>Вода:</strong> 90-95°C
+                        </div>
+                        <div class="detail">
+                            <strong>Подача:</strong> С водой отдельно
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showRecipe('americano')">Посмотреть рецепт</button>
+                </div>
+            </div>
+
+            <!-- Рецепт 5 -->
+            <div class="card">
+                <img src="мокко.jpg" alt="Мокка" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Мокка</h3>
+                    <p class="card-text">Гармоничное сочетание кофе, шоколада и молока. Настоящий десертный напиток.</p>
+                    <div class="recipe-details">
+                        <div class="detail">
+                            <strong>Шоколад:</strong> Тёмный, 20г
+                        </div>
+                        <div class="detail">
+                            <strong>Порядок:</strong> Шоколад → эспрессо → молоко
+                        </div>
+                        <div class="detail">
+                            <strong>Украшение:</strong> Тёртый шоколад
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showRecipe('mocha')">Посмотреть рецепт</button>
+                </div>
+            </div>
+
+            <!-- Рецепт 6 -->
+            <div class="card">
+                <img src="раф.png" alt="Раф кофе" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Раф кофе</h3>
+                    <p class="card-text">Нежный кремовый напиток, взбитый вместе со сливками. Русская классика.</p>
+                    <div class="recipe-details">
+                        <div class="detail">
+                            <strong>Сливки:</strong> 11%, 100 мл
+                        </div>
+                        <div class="detail">
+                            <strong>Взбивание:</strong> В питчере
+                        </div>
+                        <div class="detail">
+                            <strong>Температура:</strong> 60-65°C
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showRecipe('raf')">Посмотреть рецепт</button>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-btn">← На главную</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        function showRecipe(recipe) {
+            const recipes = {
+                espresso: {
+                    title: "Классический эспрессо",
+                    steps: [
+                        "Помелите 18-20г кофе тонким помолом",
+                        "Утрамбуйте кофе в корзине с давлением 15-20кг",
+                        "Прогрейте группу и чашку",
+                        "Заваривайте 25-30 секунд",
+                        "Получите 30-40мл напитка"
+                    ]
+                },
+                cappuccino: {
+                    title: "Нежный капучино",
+                    steps: [
+                        "Приготовьте 30мл эспрессо",
+                        "Взбейте 100мл молока до 60-65°C",
+                        "Добейтесь бархатистой пенки",
+                        "Влейте молоко в эспрессо",
+                        "Создайте рисунок на пенке"
+                    ]
+                },
+                latte: {
+                    title: "Латте с сиропом",
+                    steps: [
+                        "Добавьте 15-20мл сиропа в чашку",
+                        "Приготовьте двойной эспрессо (60мл)",
+                        "Взбейте 200мл молока",
+                        "Аккуратно влейте молоко в чашку",
+                        "Украсьте по желанию"
+                    ]
+                },
+                americano: {
+                    title: "Американо",
+                    steps: [
+                        "Приготовьте 30-40мл эспрессо",
+                        "Нагрейте 120-150мл воды до 90-95°C",
+                        "Влейте эспрессо в чашку",
+                        "Добавьте горячую воду",
+                        "Подавайте сразу"
+                    ]
+                },
+                mocha: {
+                    title: "Мокка",
+                    steps: [
+                        "Растопите 20г тёмного шоколада",
+                        "Приготовьте двойной эспрессо",
+                        "Смешайте шоколад с эспрессо",
+                        "Добавьте взбитое молоко",
+                        "Украсьте тёртым шоколадом"
+                    ]
+                },
+                raf: {
+                    title: "Раф кофе",
+                    steps: [
+                        "Приготовьте 30мл эспрессо",
+                        "Добавьте 100мл сливок 11%",
+                        "Добавьте 10г ванильного сахара",
+                        "Взбейте всё вместе в питчере",
+                        "Доведите до 60-65°C"
+                    ]
+                }
+            };
+
+            const recipeData = recipes[recipe];
+            if (recipeData) {
+                const steps = recipeData.steps.map(step => `• ${step}`).join('\n');
+                alert(`${recipeData.title}\n\n${steps}`);
+            } else {
+                alert('Рецепт находится в разработке! Скоро появится!');
+            }
+        }
+    </script>
+</body>
+</html>

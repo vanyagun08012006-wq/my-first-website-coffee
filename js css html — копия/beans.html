@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="author" content="Ванягин, Крыжановский">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейные зёрна - Coffee Art Lab</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="beans.css">
+</head>
+<body>
+    <div class="content">
+        <header class="header">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-icon">☕</span>
+                    Coffee Art Lab
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="recipes.html" class="nav-link">Рецепты</a></li>
+                    <li><a href="beans.html" class="nav-link active">Зёрна</a></li>
+                    <li><a href="brewing.html" class="nav-link">Заваривание</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="page-hero">
+            <h1 class="page-title">Мир кофейных зёрен</h1>
+            <p class="page-subtitle">Откройте различия между сортами, узнайте о регионах выращивания и вкусовых профилях</p>
+        </section>
+
+        <div class="cards-grid">
+            <!-- Арабика -->
+            <div class="card">
+                <img src="арабика.png" alt="Арабика" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Арабика</h3>
+                    <p class="card-text">Нежный вкус с фруктовыми и цветочными нотами. Содержит меньше кофеина чем робуста, но обладает более сложным вкусовым профилем.</p>
+                    <div class="bean-details">
+                        <div class="detail">
+                            <strong>📊 Кофеин:</strong> 1.2-1.5%
+                        </div>
+                        <div class="detail">
+                            <strong>🌍 Регионы:</strong> Эфиопия, Бразилия, Колумбия
+                        </div>
+                        <div class="detail">
+                            <strong>👅 Вкус:</strong> Сладкий, сложный, с кислинкой
+                        </div>
+                        <div class="detail">
+                            <strong>💰 Цена:</strong> Выше средней
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBeanInfo('arabica')">Узнать больше</button>
+                </div>
+            </div>
+
+            <!-- Робуста -->
+            <div class="card">
+                <img src="Робуста.png" alt="Робуста" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Робуста</h3>
+                    <p class="card-text">Крепкий, насыщенный вкус с земляными нотами. Идеальна для эспрессо-смесей благодаря густой крема и устойчивости к болезням.</p>
+                    <div class="bean-details">
+                        <div class="detail">
+                            <strong>📊 Кофеин:</strong> 2.2-2.7%
+                        </div>
+                        <div class="detail">
+                            <strong>🌍 Регионы:</strong> Вьетнам, Индия, Индонезия
+                        </div>
+                        <div class="detail">
+                            <strong>👅 Вкус:</strong> Горький, крепкий, ореховый
+                        </div>
+                        <div class="detail">
+                            <strong>💰 Цена:</strong> Бюджетная
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBeanInfo('robusta')">Узнать больше</button>
+                </div>
+            </div>
+
+            <!-- Либерика -->
+            <div class="card">
+                <img src="Либерика.png" alt="Либерика" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Либерика</h3>
+                    <p class="card-text">Редкий сорт с уникальным ароматом. Чаще используется в смесях для придания особого букета. Имеет цветочные и дымные ноты.</p>
+                    <div class="bean-details">
+                        <div class="detail">
+                            <strong>📊 Кофеин:</strong> 1.5-1.8%
+                        </div>
+                        <div class="detail">
+                            <strong>🌍 Регионы:</strong> Западная Африка, Малайзия
+                        </div>
+                        <div class="detail">
+                            <strong>👅 Вкус:</strong> Дымный, цветочный, древесный
+                        </div>
+                        <div class="detail">
+                            <strong>💰 Цена:</strong> Премиум
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBeanInfo('liberica')">Узнать больше</button>
+                </div>
+            </div>
+
+            <!-- Смеси -->
+            <div class="card">
+                <img src="Авторские смеси .png" alt="Авторские смеси" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Авторские смеси</h3>
+                    <p class="card-text">Уникальные комбинации зёрен из разных регионов для создания идеального баланса вкуса, кислотности и крепости.</p>
+                    <div class="bean-details">
+                        <div class="detail">
+                            <strong>🎯 Цель:</strong> Сбалансированный вкус
+                        </div>
+                        <div class="detail">
+                            <strong>📊 Состав:</strong> 70-100% арабика
+                        </div>
+                        <div class="detail">
+                            <strong>👅 Профиль:</strong> Зависит от состава
+                        </div>
+                        <div class="detail">
+                            <strong>🍽️ Использование:</strong> Универсальное
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBeanInfo('blends')">Узнать больше</button>
+                </div>
+            </div>
+
+            <!-- Степени обжарки -->
+            <div class="card">
+                <img src="Степени обжарки.png" alt="Степени обжарки" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Степени обжарки</h3>
+                    <p class="card-text">От светлой до тёмной - каждая степень обжарки раскрывает разные грани вкуса кофейных зёрен.</p>
+                    <div class="bean-details">
+                        <div class="detail">
+                            <strong>⚪ Light:</strong> Кислинка, фруктовость
+                        </div>
+                        <div class="detail">
+                            <strong>🟤 Medium:</strong> Баланс, ореховость
+                        </div>
+                        <div class="detail">
+                            <strong>🔴 Dark:</strong> Горечь, шоколад
+                        </div>
+                        <div class="detail">
+                            <strong>⚫ Very Dark:</strong> Дымность, карамель
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBeanInfo('roasting')">Узнать больше</button>
+                </div>
+            </div>
+
+            <!-- Хранение -->
+            <div class="card">
+                <img src="Правила хранения.png" alt="Правила хранения" class="card-img">
+                <div class="card-content">
+                    <h3 class="card-title">Правила хранения</h3>
+                    <p class="card-text">Как сохранить свежесть и аромат кофейных зёрен надолго. Основные враги кофе: воздух, свет, влага и тепло.</p>
+                    <div class="bean-details">
+                        <div class="detail">
+                            <strong>⏱️ Срок:</strong> 2-4 недели после обжарки
+                        </div>
+                        <div class="detail">
+                            <strong>📦 Тара:</strong> Герметичная, непрозрачная
+                        </div>
+                        <div class="detail">
+                            <strong>🌡️ Температура:</strong> Комнатная
+                        </div>
+                        <div class="detail">
+                            <strong>☀️ Свет:</strong> Защита от прямого
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBeanInfo('storage')">Узнать больше</button>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-btn">← На главную</a>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="beans.js"></script>
+</body>
+</html>

@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ванягин, Крыжановский">
+    <title>Контакты - Coffee Art Lab</title>
+    <link rel="stylesheet" href="contacts.css">
+</head>
+<body>
+    <div class="contacts-container">
+        <!-- Header -->
+        <header class="contacts-header">
+            <div class="logo">
+                <h1>Coffee Art Lab</h1>
+            </div>
+            <nav class="contacts-nav">
+                <a href="index.html" class="nav-link">Главная</a>
+                <a href="recipes.html" class="nav-link">Рецепты</a>
+                <a href="beans.html" class="nav-link">Зёрна</a>
+                <a href="brewing.html" class="nav-link">Заваривание</a>
+                <a href="contacts.html" class="nav-link active">Контакты</a>
+            </nav>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="contacts-hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Свяжитесь с нами</h2>
+                <p class="hero-subtitle">Мы всегда рады новым знакомствам и сотрудничеству</p>
+            </div>
+        </section>
+
+        <!-- Main Content -->
+        <main class="contacts-main">
+            <div class="contacts-grid">
+                <!-- Contact Information -->
+                <section class="contact-info-section">
+                    <h3 class="section-title">Наши контакты</h3>
+                    
+                    <div class="contact-cards">
+                        <div class="contact-card">
+                            <div class="contact-icon">📍</div>
+                            <div class="contact-details">
+                                <h4>Адрес</h4>
+                                <p>ул. Кофейная, 15<br>Москва, 101000</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">📞</div>
+                            <div class="contact-details">
+                                <h4>Телефон</h4>
+                                <p>+7 (495) 123-45-67</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">✉️</div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>info@coffeeartlab.ru</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">🕒</div>
+                            <div class="contact-details">
+                                <h4>Часы работы</h4>
+                                <p>Пн-Пт: 8:00 - 22:00<br>Сб-Вс: 9:00 - 23:00</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Links -->
+                    <div class="social-section">
+                        <h4>Мы в соцсетях</h4>
+                        <div class="social-links">
+                            <a href="#" class="social-link">Instagram</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">Telegram</a>
+                            <a href="#" class="social-link">VK</a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Registration Form -->
+                <section class="registration-section">
+                    <div class="form-header">
+                        <h3 class="section-title">Присоединяйтесь к кофейному сообществу</h3>
+                        <p class="form-subtitle">Зарегистрируйтесь и получите доступ к эксклюзивным рецептам и скидкам</p>
+                    </div>
+                    
+                    <form id="registrationForm" class="registration-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="firstName">Имя</label>
+                                <input type="text" id="firstName" name="firstName" required placeholder="Введите ваше имя">
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Фамилия</label>
+                                <input type="text" id="lastName" name="lastName" required placeholder="Введите вашу фамилию">
+                                <span class="error-message"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required placeholder="your@email.com">
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Телефон</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="+7 (999) 999-99-99">
+                            <span class="error-message"></span>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="password">Пароль</label>
+                                <input type="password" id="password" name="password" required placeholder="Минимум 6 символов">
+                                <span class="error-message"></span>
+                            </div>
+                            <div class="form-group">
+                                <label for="confirmPassword">Подтвердите пароль</label>
+                                <input type="password" id="confirmPassword" name="confirmPassword" required placeholder="Повторите пароль">
+                                <span class="error-message"></span>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Предпочтения в кофе</label>
+                            <div class="coffee-preferences">
+                                <label class="preference-checkbox">
+                                    <input type="checkbox" name="preferences" value="arabica">
+                                    <span class="checkmark"></span>
+                                    Арабика
+                                </label>
+                                <label class="preference-checkbox">
+                                    <input type="checkbox" name="preferences" value="robusta">
+                                    <span class="checkmark"></span>
+                                    Робуста
+                                </label>
+                                <label class="preference-checkbox">
+                                    <input type="checkbox" name="preferences" value="espresso">
+                                    <span class="checkmark"></span>
+                                    Эспрессо
+                                </label>
+                                <label class="preference-checkbox">
+                                    <input type="checkbox" name="preferences" value="filter">
+                                    <span class="checkmark"></span>
+                                    Фильтр-кофе
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="newsletter" name="newsletter" checked>
+                                <span class="custom-checkbox"></span>
+                                Получать новости о новых сортах кофе и акциях
+                            </label>
+                        </div>
+
+                        <div class="form-group checkbox-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" id="terms" name="terms" required>
+                                <span class="custom-checkbox"></span>
+                                Я согласен с <a href="#" class="terms-link">условиями использования</a> и <a href="#" class="terms-link">политикой конфиденциальности</a>
+                            </label>
+                            <span class="error-message"></span>
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            <span class="btn-text">Создать аккаунт</span>
+                            <span class="btn-loading">
+                                <div class="spinner"></div>
+                            </span>
+                            <div class="btn-success">✅</div>
+                        </button>
+
+                        <div class="form-footer">
+                            <p>Уже есть аккаунт? <a href="#" class="login-link">Войти</a></p>
+                        </div>
+                    </form>
+
+                    <!-- Success Message -->
+                    <div id="successMessage" class="success-message">
+                        <div class="success-content">
+                            <div class="success-icon">🎉</div>
+                            <h4>Добро пожаловать в Coffee Art Lab!</h4>
+                            <p>Ваш аккаунт успешно создан. Проверьте email для подтверждения регистрации.</p>
+                            <div class="success-benefits">
+                                <div class="benefit-item">⭐ Эксклюзивные рецепты</div>
+                                <div class="benefit-item">⭐ Скидка 10% на первый заказ</div>
+                                <div class="benefit-item">⭐ Доступ к мастер-классам</div>
+                            </div>
+                            <button class="success-btn" onclick="resetForm()">Продолжить изучение</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="contacts-footer">
+            <p>&copy; 2025 Coffee Art Lab. Все права защищены.</p>
+        </footer>
+    </div>
+
+    <script src="js/contacts.js"></script>
+</body>
+</html>

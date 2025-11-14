@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Ванягин, Крыжановский">
+    <title>Методы заваривания - Coffee Art Lab</title>
+    <link rel="stylesheet" href="brewing.css">
+</head>
+<body>
+    <div class="content">
+        <header class="header">
+            <nav class="nav">
+                <div class="logo">
+                    <span class="logo-icon">☕</span>
+                    Coffee Art Lab
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="nav-link">Главная</a></li>
+                    <li><a href="recipes.html" class="nav-link">Рецепты</a></li>
+                    <li><a href="beans.html" class="nav-link">Зёрна</a></li>
+                    <li><a href="brewing.html" class="nav-link active">Заваривание</a></li>
+                    <li><a href="contacts.html" class="nav-link">Контакты</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="page-hero">
+            <h1 class="page-title">Искусство заваривания</h1>
+            <p class="page-subtitle">Откройте разные методы приготовления кофе и найдите свой идеальный способ</p>
+        </section>
+
+        <div class="cards-grid">
+            <!-- Эспрессо -->
+            <div class="card">
+                <div class="brewing-img">
+                    <img src="эспрессо.png" alt="Эспрессо">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Эспрессо</h3>
+                    <p class="card-text">Быстрое приготовление под высоким давлением. Идеально для крепкого насыщенного кофе с густой кремой.</p>
+                    <div class="brewing-details">
+                        <div class="detail">
+                            <strong>⏱️ Время:</strong> 25-30 секунд
+                        </div>
+                        <div class="detail">
+                            <strong>🌡️ Температура:</strong> 90-96°C
+                        </div>
+                        <div class="detail">
+                            <strong>⚡ Давление:</strong> 9 бар
+                        </div>
+                        <div class="detail">
+                            <strong>📏 Помол:</strong> Тонкий
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBrewingGuide('espresso')">Инструкция</button>
+                </div>
+            </div>
+
+            <!-- Френч-пресс -->
+            <div class="card">
+                <div class="brewing-img">
+                    <img src="заваривания Френч-пресс.png" alt="Френч-пресс">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Френч-пресс</h3>
+                    <p class="card-text">Простотой и эффективный метод. Сохраняет натуральные масла и насыщенный вкус кофе.</p>
+                    <div class="brewing-details">
+                        <div class="detail">
+                            <strong>⏱️ Время:</strong> 4 минуты
+                        </div>
+                        <div class="detail">
+                            <strong>🌡️ Температура:</strong> 96°C
+                        </div>
+                        <div class="detail">
+                            <strong>📏 Помол:</strong> Крупный
+                        </div>
+                        <div class="detail">
+                            <strong>💧 Пропорции:</strong> 1:15
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBrewingGuide('frenchpress')">Инструкция</button>
+                </div>
+            </div>
+
+            <!-- Pour-over -->
+            <div class="card">
+                <div class="brewing-img">
+                    <img src="заваривания Pour-over.png" alt="Pour-over">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Pour-over</h3>
+                    <p class="card-text">Ручное заваривание через фильтр. Чистый и яркий вкус с тонкими нотами и ароматом.</p>
+                    <div class="brewing-details">
+                        <div class="detail">
+                            <strong>⏱️ Время:</strong> 2-3 минуты
+                        </div>
+                        <div class="detail">
+                            <strong>🌡️ Температура:</strong> 92-96°C
+                        </div>
+                        <div class="detail">
+                            <strong>📏 Помол:</strong> Средний
+                        </div>
+                        <div class="detail">
+                            <strong>💧 Пропорции:</strong> 1:16
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBrewingGuide('pourover')">Инструкция</button>
+                </div>
+            </div>
+
+            <!-- Аэропресс -->
+            <div class="card">
+                <div class="brewing-img">
+                    <img src="заваривания Аэропресс .png" alt="Аэропресс">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Аэропресс</h3>
+                    <p class="card-text">Быстрый и универсальный метод. Можно готовить как крепкий, так и мягкий кофе.</p>
+                    <div class="brewing-details">
+                        <div class="detail">
+                            <strong>⏱️ Время:</strong> 1-2 минуты
+                        </div>
+                        <div class="detail">
+                            <strong>🌡️ Температура:</strong> 85-90°C
+                        </div>
+                        <div class="detail">
+                            <strong>📏 Помол:</strong> Средне-тонкий
+                        </div>
+                        <div class="detail">
+                            <strong>💧 Пропорции:</strong> 1:12
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBrewingGuide('aeropress')">Инструкция</button>
+                </div>
+            </div>
+
+            <!-- Кемекс -->
+            <div class="card">
+                <div class="brewing-img">
+                    <img src="заваривания Кемекс .png" alt="Кемекс">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Кемекс</h3>
+                    <p class="card-text">Элегантный метод с толстым фильтром. Даёт очень чистый и прозрачный напиток.</p>
+                    <div class="brewing-details">
+                        <div class="detail">
+                            <strong>⏱️ Время:</strong> 4-5 минут
+                        </div>
+                        <div class="detail">
+                            <strong>🌡️ Температура:</strong> 94-96°C
+                        </div>
+                        <div class="detail">
+                            <strong>📏 Помол:</strong> Средне-крупный
+                        </div>
+                        <div class="detail">
+                            <strong>💧 Пропорции:</strong> 1:15
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBrewingGuide('chemex')">Инструкция</button>
+                </div>
+            </div>
+
+            <!-- Мока -->
+            <div class="card">
+                <div class="brewing-img">
+                    <img src="Мока-pot.png" alt="Мока-пот">
+                </div>
+                <div class="card-content">
+                    <h3 class="card-title">Мока-pot</h3>
+                    <p class="card-text">Итальянская классика. Готовит крепкий кофе под давлением пара, похожий на эспрессо.</p>
+                    <div class="brewing-details">
+                        <div class="detail">
+                            <strong>⏱️ Время:</strong> 5-7 минут
+                        </div>
+                        <div class="detail">
+                            <strong>🌡️ Температура:</strong> Нагрев на плите
+                        </div>
+                        <div class="detail">
+                            <strong>📏 Помол:</strong> Средний
+                        </div>
+                        <div class="detail">
+                            <strong>💧 Пропорции:</strong> 1:10
+                        </div>
+                    </div>
+                    <button class="btn btn-primary" onclick="showBrewingGuide('moka')">Инструкция</button>
+                </div>
+            </div>
+        </div>
+
+        <a href="index.html" class="back-btn">← На главную</a>
+    </div>
+
+    <script src="brewing.js"></script>
+</body>
+</html>
